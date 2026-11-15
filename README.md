@@ -17,4 +17,4 @@ Class & Section: CSE 'B'
 | 09 | Comparing classifiers, hyper-parameter tuning, LIME explanations | `classifier_comparison_tuning_lime.py` |
 | 10 | PCA and stacking ensembles | `pca_and_stacking_ensembles.py` |
 
-Datasets are not included in the repo. Labs 02–04 read `Lab Session Data.xlsx` or `marketing_campaign.xlsx` (Lab 04 still points to a full `C:\College\...` path — edit it to your own location), Lab 05–06 read `project_dataset.csv`, and Labs 07–10 read `uniswap_v3_swaps_synthetic.csv`; place the file next to the script before running it.
+Datasets are not included in the repo. Labs 02–04 read `Lab Session Data.xlsx` or `marketing_campaign.xlsx`, Lab 05–06 read `project_dataset.csv`, and Labs 07–10 read `uniswap_v3_swaps_synthetic.csv`; place the file next to the script before running it.

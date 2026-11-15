@@ -21,7 +21,7 @@ def minkowski_dist(x,y,p):
         distance+=abs(x[i]-y[i])**p
     return distance**(1/p)
 
-df=pd.read_excel(r"C:\College\5th sem\machine learning lab\lab3\Lab Session Data.xlsx",sheet_name='marketing_campaign')
+df=pd.read_excel("Lab Session Data.xlsx",sheet_name='marketing_campaign')
 
 print("before encoding:",df.shape)
 df=label_encoder(df,"Education")
